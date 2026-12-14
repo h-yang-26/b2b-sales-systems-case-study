@@ -2,7 +2,7 @@
 
 **A proposed design that keeps quotes, orders and shipments separate, so the same demand isn’t counted twice.**
 
-[Read the case study](https://h-yang-26.github.io/projects/b2b-sales-systems-case-study/) · [How this was built](#how-this-was-built) · [Portfolio](https://h-yang-26.github.io/)
+[Read the case study](https://h-yang.dev/projects/b2b-sales-systems-case-study/) · [How this was built](#how-this-was-built) · [Portfolio](https://h-yang.dev/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/order-quantities-dark.svg">
@@ -93,7 +93,7 @@ This is future work. None of it exists in this repository, and nothing here clai
 
 ## How this was built
 
-All data in this project is fictional, and the results say nothing about my employer’s systems. The case study was produced independently of my employer: ChatGPT and Claude helped with design and planning, Codex and Claude Code produced the documents, fictional scenario and checking scripts under my direction, and I made the judgment calls and approved the results. [How these were built](https://h-yang-26.github.io/how-these-were-built/) on the portfolio site explains who decided what and how the results were checked.
+All data in this project is fictional, and the results say nothing about any employer’s or client’s systems. The case study was produced independently: ChatGPT and Claude helped with design and planning, Codex and Claude Code produced the documents, fictional scenario and checking scripts under my direction, and I made the judgment calls and approved the results. [How these were built](https://h-yang.dev/how-these-were-built/) on the portfolio site explains who decided what and how the results were checked.
 
 ## Attribution and licensing
 
